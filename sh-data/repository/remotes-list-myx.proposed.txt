@@ -57,3 +57,5 @@ myx/mdci-packages-myx/setup.feature-tincd/	git@github.com:myx/mdci.setup.feature
 myx/mdci-packages-myx/setup.machine-l6route-minimal/	git@github.com:myx/mdci.setup.machine-l6route-minimal.git
 myx/mdci-packages-myx/setup.feature-elasticsearch/	git@github.com:myx/mdci.setup.feature-elasticsearch.git
 myx/mdci-packages-myx/setup.machine-ubuntu/	git@github.com:myx/mdci.setup.machine-ubuntu.git
+myx/mdci-packages-myx/setup.machine-mlog		git@github.com:myx/mdci.setup.machine-mlog.git
+myx/mdci-packages-myx/setup.machine-mgit		git@github.com:myx/mdci.setup.machine-mgit.git
