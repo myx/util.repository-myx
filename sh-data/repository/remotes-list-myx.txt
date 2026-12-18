@@ -40,7 +40,9 @@ myx/mdci-packages-myx/build.feature-java.compile/	git@github.com:myx/mdci.build.
 myx/mdci-packages-myx/setup.feature-lancedb/	git@github.com:myx/mdci.setup.feature-lancedb.git
 myx/mdci-packages-myx/setup.feature-local-ai/	git@github.com:myx/mdci.setup.feature-local-ai.git
 myx/mdci-packages-myx/setup.feature-monit/	git@github.com:myx/mdci.setup.feature-monit.git
+myx/mdci-packages-myx/setup.feature-mdci-client/	git@github.com:myx/mdci.setup.feature-mdci-client.git
 myx/mdci-packages-myx/setup.feature-myx.common/	git@github.com:myx/mdci.setup.feature-myx.common.git
+myx/mdci-packages-myx/setup.machine-cockroach/	git@github.com:myx/mdci.setup.machine-cockroach.git
 myx/mdci-packages-myx/setup.machine-mdci/	git@github.com:myx/mdci.setup.machine-mdci.git
 myx/mdci-packages-myx/setup.machine-mgpu/	git@github.com:myx/mdci.setup.machine-mgpu.git
 
