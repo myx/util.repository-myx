@@ -34,6 +34,7 @@ WorkspaceBootstrap --force --git-clone --config-stdin \
 
     # The source subsystem answers once.
         source exec env | grep MD ; echo '👋 Source Hello!'
+        deploy exec env | grep MD ; echo '👋 Deploy Hello!'
 
     # The list is the definition of the tree. A fresh clone holds the tooling only, so the index
     # cannot select the namespace's own projects yet. The rows are read from the list by name and
