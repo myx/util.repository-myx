@@ -59,3 +59,4 @@ myx/mdci-packages-myx/setup.feature-elasticsearch/	git@github.com:myx/mdci.setup
 myx/mdci-packages-myx/setup.machine-ubuntu/	git@github.com:myx/mdci.setup.machine-ubuntu.git
 myx/mdci-packages-myx/setup.machine-mlog		git@github.com:myx/mdci.setup.machine-mlog.git
 myx/mdci-packages-myx/setup.machine-mgit		git@github.com:myx/mdci.setup.machine-mgit.git
+myx/mdci-packages-myx/setup.feature-mlog-logger		git@github.com:myx/mdci.setup.feature-mlog-logger.git

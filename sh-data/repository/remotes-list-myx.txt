@@ -55,3 +55,4 @@ lib/lib.apache-commons-compress/	git@github.com:myx-distro-libs/lib.apache-commo
 myx/myx.common/os-java/	git@github.com:myx/myx-distro-meta-os-java.git
 myx/mdci-packages-myx/setup.machine-mlog		git@github.com:myx/mdci.setup.machine-mlog.git
 myx/mdci-packages-myx/setup.machine-mgit		git@github.com:myx/mdci.setup.machine-mgit.git
+myx/mdci-packages-myx/setup.feature-mlog-logger		git@github.com:myx/mdci.setup.feature-mlog-logger.git
