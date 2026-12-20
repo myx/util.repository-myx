@@ -39,6 +39,10 @@ myx/myx.distro-system/	git@github.com:myx/myx.distro-system.git	main
 myx/mdci-packages-myx/build.feature-java.compile/	git@github.com:myx/mdci.build.feature-java.compile.git
 myx/mdci-packages-myx/setup.feature-lancedb/	git@github.com:myx/mdci.setup.feature-lancedb.git
 myx/mdci-packages-myx/setup.feature-local-ai/	git@github.com:myx/mdci.setup.feature-local-ai.git
+myx/mdci-packages-myx/setup.machine-freebsd/  git@github.com:myx/mdci.setup.machine-freebsd.git
+myx/mdci-packages-myx/setup.machine-freebsd-bhyve-host/ git@github.com:myx/mdci.setup.machine-freebsd-bhyve-host.git
+myx/mdci-packages-myx/setup.machine-l6route-full/ git@github.com:myx/mdci.setup.machine-l6route-full.git
+myx/mdci-packages-myx/setup.machine-l6route-minimal/ git@github.com:myx/mdci.setup.machine-l6route-minimal.git
 myx/mdci-packages-myx/setup.feature-monit/	git@github.com:myx/mdci.setup.feature-monit.git
 myx/mdci-packages-myx/setup.feature-mdci-client/	git@github.com:myx/mdci.setup.feature-mdci-client.git
 myx/mdci-packages-myx/setup.feature-myx.common/	git@github.com:myx/mdci.setup.feature-myx.common.git
