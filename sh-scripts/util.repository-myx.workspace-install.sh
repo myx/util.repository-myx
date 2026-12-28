@@ -27,10 +27,8 @@ WorkspaceBootstrap --force --git-clone --config-stdin \
     # The umbrella project itself, then the tooling the source subsystem runs on.
         source pull myx/util.repository-myx:master:git@github.com:myx/util.repository-myx.git
 
-    # The tooling origin is a line in the console, not an open choice. The console reads
-    # `.local`, `source`, or an absolute path to a workspace's `.local` or `source`, so the
-    # path is written in full: a bare workspace name would fall back to `.local` silently.
-        source exec Source DistroSourceTools --system-config-option --upsert MDLT_CONSOLE_ORIGIN /Users/myx/Workspaces/ws-myx-devops/source
+    # The console runs the installed tooling in `.local`. To run a tooling source tree instead, set it once in the new workspace:
+    #   DistroSourceTools --system-config-option --upsert MDLT_CONSOLE_ORIGIN <absolute path of that workspace’s source>
 
     # The source subsystem answers once.
         source exec env | grep MD ; echo '👋 Source Hello!'
